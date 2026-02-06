@@ -7,12 +7,17 @@ namespace LAB1_C_
 {
     internal class String_Class
     {
-        public string value;
+        private string value;
 
         public String_Class()
         {
             value = " ";
 
+        }
+
+        public void Set_Word(string str)
+        {
+            value = str;
         }
         public string Get_Word()
         {
