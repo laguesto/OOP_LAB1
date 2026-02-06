@@ -3,12 +3,15 @@
 
 class String_Class
 {
-public: 
+ private:
 	std::string value;
+public: 
+
 
 	String_Class();
 
-	std::string Get_String(); 
+	std::string Get_Word();
+	void Set_Word(const std::string str);
 
 	int Get_Length();
 

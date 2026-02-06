@@ -7,10 +7,16 @@ String_Class::String_Class()
 }
 
 
-std::string String_Class::Get_String()
+std::string String_Class::Get_Word()
 {
 	return value;
 }
+
+void String_Class::Set_Word( const std::string str)
+{
+    String_Class::value = str;
+}
+
 
 int String_Class::Get_Length()
 {
